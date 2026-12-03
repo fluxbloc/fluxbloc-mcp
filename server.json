@@ -3,7 +3,11 @@
   "name": "com.fluxbloc/fluxbloc",
   "title": "FluxBloc",
   "description": "Find creators, explain brand fit, and turn social conversations into leads.",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "repository": {
+    "url": "https://github.com/fluxbloc/fluxbloc-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
