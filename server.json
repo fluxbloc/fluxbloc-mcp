@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.fluxbloc/fluxbloc",
+  "title": "FluxBloc",
+  "description": "Find creators, explain brand fit, and turn social conversations into leads.",
+  "version": "1.0.2",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.fluxbloc.com/mcp"
+    }
+  ]
+}
