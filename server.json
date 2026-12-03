@@ -3,7 +3,15 @@
   "name": "com.fluxbloc/fluxbloc",
   "title": "FluxBloc",
   "description": "Find creators, explain brand fit, and turn social conversations into leads.",
-  "version": "1.0.3",
+  "version": "1.0.4",
+  "websiteUrl": "https://fluxbloc.com/docs/mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/fluxbloc/fluxbloc-mcp/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/fluxbloc/fluxbloc-mcp",
     "source": "github"
