@@ -14,6 +14,10 @@ Support: hello@fluxbloc.com
 
 Privacy: https://fluxbloc.com/privacy
 
+## Screenshot
+
+![FluxBloc MCP beauty creator matches](assets/chatgpt-beauty-creators.jpg)
+
 ## Tools
 
 - search_creators: Search creators for a product, category, region, audience, or campaign goal.
